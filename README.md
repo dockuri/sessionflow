@@ -35,3 +35,7 @@ bash start.sh
 ## Status
 
 Version `0.1.0` — local synthetic prototype imported for scope `r6.88`. Not a live deployment or production rollout.
+
+## Documentation
+
+See the [documentation index](docs/README.md) and [error catalog](errors/README.md).
