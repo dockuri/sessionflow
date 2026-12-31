@@ -1,0 +1,29 @@
+{
+  "schema": "cotutorial.tutorial/v1",
+  "id": "sessionflow-fixture",
+  "generator": "sessionflow",
+  "title": "SessionFlow offline fixture tests",
+  "summary": "No tracking, network, deployment or write to existing state.",
+  "steps": [
+    {
+      "id": "verify",
+      "title": "Check deterministic synthetic session preferences",
+      "actor": "machine",
+      "kind": "read",
+      "depends_on": [],
+      "requires_grant": false,
+      "description": "Run known local unit fixture only.",
+      "probe": {
+        "type": "shell",
+        "command": "python3 -B -m unittest -v test_sessionflow.py",
+        "expect": {
+          "exit": 0
+        }
+      },
+      "actions": [],
+      "bang_links": [],
+      "bang_commands": [],
+      "status": "pending"
+    }
+  ]
+}
