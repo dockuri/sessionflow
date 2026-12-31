@@ -1,0 +1,68 @@
+{
+  "schema": "sessionflow.pilot/v1",
+  "pilot": "szybkawycena",
+  "source_example": "prototypowanie/szybkawycena/examples/quote-cnc-lodz.json",
+  "vertical": "quote",
+  "synthetic": true,
+  "contains_customer_data": false,
+  "urifront": {
+    "runtimeRef": "urn:szybkawycena:runtime:1",
+    "namespace": "szybkawycena",
+    "locale": "pl",
+    "theme": "light"
+  },
+  "sample_quote": {
+    "quote_id": "cnc-lodz-0001",
+    "process": "cnc",
+    "op": "mill",
+    "unit": "mm",
+    "params": {
+      "width_mm": 800,
+      "height_mm": 480,
+      "hole_count": 4,
+      "quantity": 1
+    }
+  },
+  "variants": [
+    {
+      "id": "szybkawycena-base-v1",
+      "revision": 1,
+      "vertical": "quote",
+      "contract": "quote-v1",
+      "qualified": true,
+      "supported": true,
+      "simplification": false,
+      "urifront_view": "urn:szybkawycena:view:quote-base:1"
+    },
+    {
+      "id": "szybkawycena-simple-v2",
+      "revision": 2,
+      "vertical": "quote",
+      "contract": "quote-v1",
+      "qualified": true,
+      "supported": true,
+      "simplification": true,
+      "urifront_view": "urn:szybkawycena:view:quote-simple:2"
+    }
+  ],
+  "synthetic_cohorts": [
+    {
+      "variant": "szybkawycena-base-v1",
+      "total": 20,
+      "completed": 14,
+      "errors": 2
+    },
+    {
+      "variant": "szybkawycena-simple-v2",
+      "total": 20,
+      "completed": 17,
+      "errors": 1
+    },
+    {
+      "variant": "szybkawycena-tiny-check",
+      "total": 3,
+      "completed": 3,
+      "errors": 0
+    }
+  ]
+}
